@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terminus Zola Musings</title>
+    <style>
+        :root {
+            --bg-color: #1c120c;
+            --text-color: #ff9940;
+            --border-color: #ff9940;
+            --font-family: "Courier New", Courier, monospace;
+        }
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: var(--font-family);
+            margin: 0;
+            padding: 2rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 85vh;
+        }
+        .terminal-container {
+            max-width: 650px;
+            width: 100%;
+            border: 1px solid var(--border-color);
+            padding: 2rem;
+            box-shadow: 0 0 15px rgba(255, 153, 64, 0.15);
+            position: relative;
+        }
+        .terminal-header {
+            background-color: var(--text-color);
+            color: var(--bg-color);
+            display: inline-block;
+            padding: 0.2rem 0.5rem;
+            font-weight: bold;
+            margin-bottom: 2rem;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+        }
+        blockquote {
+            margin: 0;
+            font-size: 1.3rem;
+            line-height: 1.6;
+        }
+        blockquote p::before {
+            content: "> ";
+        }
+        cite {
+            display: block;
+            margin-top: 1.5rem;
+            font-style: normal;
+            font-size: 0.9.5rem;
+            opacity: 0.8;
+            text-align: right;
+        }
+        cite::before {
+            content: "— ";
+        }
+    </style>
+</head>
+<body>
+
+    <div class="terminal-container">
+        <div class="terminal-header">Terminus://Insight</div>
+        <blockquote id="quote">
+            <p>Seems like everyone and his mother are using the Terminus Zola theme on their website these days.</p>
+            <cite>Top Security Expert</cite>
+        </blockquote>
+    </div>
+
+</body>
+</html>
